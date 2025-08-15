@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import React from "react";
 
-const api_key = "486f694af6cf8169f58a29d18e2a53d4";
+const api_key = "";
 
 export default function useMovieDetails(id) {
   const [movie, setMovie] = React.useState({});
